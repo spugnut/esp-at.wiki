@@ -27,17 +27,21 @@ Add line:
 <pre>
 export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"
 </pre>
-`Ctrl-O`, `“Y”`, `Ctrl-X`
-Run:
+Type `Ctrl-O`, `“Y”`, `Ctrl-X`, then run:
 <pre>
 export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"
 </pre>
 
 ## Install prerequisites
-sudo apt-get install gcc git wget make libncurses-dev bison gperf python python-serial python-pip flex open-vm-tools
-pip install esptool click future pyparsing==2.3.1 pyelftools xlrd
-git clone https://github.com/espressif/crosstool-NG.git
-Clone AT project
-git clone https://github.com/spugnut/esp-at
-cd esp-at
-make flash
+<pre>
+sudo apt-get install gcc git wget make libncurses-dev bison gperf python python-serial python-pip flex open-vm-tools  
+pip install esptool click future pyparsing==2.3.1 pyelftools xlrd  
+git clone https://github.com/espressif/crosstool-NG.git  
+</pre>
+
+## Clone AT Project
+<pre>
+git clone https://github.com/spugnut/esp-at  
+cd esp-at  
+make flash  
+<pre>
