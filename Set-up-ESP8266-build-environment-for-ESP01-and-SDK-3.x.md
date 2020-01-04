@@ -43,6 +43,10 @@ git clone https://github.com/espressif/crosstool-NG.git
 ## Clone AT Project
 <pre>
 git clone https://github.com/spugnut/esp-at  
+<pre>
+
+## Build AT Project
+<pre>
 cd esp-at  
 make flash  
 <pre>
