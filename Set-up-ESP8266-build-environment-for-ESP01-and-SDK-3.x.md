@@ -27,7 +27,8 @@ Add line:
 <pre>
 export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"
 </pre>
-Type `Ctrl-O`, `Y`, `Ctrl-X`, then run:
+Type `Ctrl-O` to save, `ENTER` to accept filename, `Ctrl-X` to exit.  
+In terminal, type:
 <pre>
 export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"
 </pre>
