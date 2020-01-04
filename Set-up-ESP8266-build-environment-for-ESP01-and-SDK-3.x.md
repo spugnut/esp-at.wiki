@@ -1,7 +1,7 @@
 ## Host
 Create VM with Debian 10.2.0 ISO from [here](https://www.debian.org/distrib/netinst), using [VirtualBox](https://www.virtualbox.org/) or [VMWare](https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/15_0).
 
-## Set Up Basic User Permissions
+## Setup Basic User Permissions
 Open terminal and run:
 <pre>
 su  
@@ -9,7 +9,7 @@ su
 </pre>
 RESTART BOX
 
-## Set Up Folders
+## Setup Folders
 Open terminal and run:
 <pre>
 mkdir esp
@@ -32,7 +32,7 @@ Type `Ctrl-O`, `Y`, `Ctrl-X`, then run:
 export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"
 </pre>
 
-## Install prerequisites
+## Install Prerequisites
 <pre>
 sudo apt-get install gcc git wget make libncurses-dev bison gperf python python-serial python-pip flex open-vm-tools  
 pip install esptool click future pyparsing==2.3.1 pyelftools xlrd  
