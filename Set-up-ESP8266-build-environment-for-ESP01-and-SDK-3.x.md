@@ -1,26 +1,39 @@
-Host
+## Host
 Create VM with Debian 10.2.0 ISO
-Set up basic user permissions
+
+## Set Up Basic User Permissions
 Open terminal and run:
-su
-/sbin/adduser [your linux username] sudo
+<pre>
+su  
+/sbin/adduser [your linux username] sudo  
+</pre>
 RESTART BOX
-Set up folders
+
+## Set Up Folders
 Open terminal and run:
+<pre>
 mkdir esp
 cd esp
-Download toolchain
-wget https://dl.espressif.com/dl/xtensa-lx106-elf-linux64-1.22.0-100-ge567ec7-5.2.0.tar.gz
-tar -xvf xtensa-lx106-elf-linux64-1.22.0-100-ge567ec7-5.2.0.tar.gz
-rm xtensa-lx106-elf-linux64-1.22.0-100-ge567ec7-5.2.0.tar.gz
-nano ~/.profile
-add line:
-export PATH=”$PATH:$HOME/esp/xtensa-lx106-elf/bin”
-Ctrl-O, “Y”, Ctrl-X
-Run:
-export PATH=”$PATH:$HOME/esp/xtensa-lx106-elf/bin”
+</pre>
 
-Install pre-reqs
+## Download Toolchain
+<pre>
+wget https://dl.espressif.com/dl/xtensa-lx106-elf-linux64-1.22.0-100-ge567ec7-5.2.0.tar.gz  
+tar -xvf xtensa-lx106-elf-linux64-1.22.0-100-ge567ec7-5.2.0.tar.gz  
+rm xtensa-lx106-elf-linux64-1.22.0-100-ge567ec7-5.2.0.tar.gz
+nano ~/.profile  
+</pre>
+Add line:
+<pre>
+export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"
+</pre>
+`Ctrl-O`, `“Y”`, `Ctrl-X`
+Run:
+<pre>
+export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"
+</pre>
+
+## Install prerequisites
 sudo apt-get install gcc git wget make libncurses-dev bison gperf python python-serial python-pip flex open-vm-tools
 pip install esptool click future pyparsing==2.3.1 pyelftools xlrd
 git clone https://github.com/espressif/crosstool-NG.git
