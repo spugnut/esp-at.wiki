@@ -1,5 +1,5 @@
 ## Host
-Create VM with Debian 10.2.0 ISO
+Create VM with Debian 10.2.0 ISO from [here](https://www.debian.org/distrib/netinst).
 
 ## Set Up Basic User Permissions
 Open terminal and run:
