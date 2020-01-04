@@ -7,7 +7,7 @@ Open terminal and run:
 su  
 /sbin/adduser [your linux username] sudo  
 </pre>
-RESTART BOX
+Restart Debian or the VM.
 
 ## Setup Folders
 Open terminal and run:
