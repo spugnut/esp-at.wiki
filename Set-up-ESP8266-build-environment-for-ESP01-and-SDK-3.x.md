@@ -27,7 +27,7 @@ Add line:
 <pre>
 export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"
 </pre>
-Type `Ctrl-O`, `“Y”`, `Ctrl-X`, then run:
+Type `Ctrl-O`, `Y`, `Ctrl-X`, then run:
 <pre>
 export PATH="$PATH:$HOME/esp/xtensa-lx106-elf/bin"
 </pre>
