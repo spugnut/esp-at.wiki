@@ -50,7 +50,7 @@ Plug your ESP into a USB adaptor and connect to PC.
 Forward the USB device to your VM.
 In terminal, do:
 <pre>
-sudo chown robin /dev/ttyUSB0
+sudo chown [your linux username] /dev/ttyUSB0
 </pre>
 
 ## Build AT Project
