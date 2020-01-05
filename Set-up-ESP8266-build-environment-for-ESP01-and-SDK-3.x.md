@@ -70,7 +70,7 @@ To pickup the latest source code and create a new build, do:
 
 <pre>
 cd esp-at 
-Make clean  
+make clean  
 make flash  
 </pre>
 
