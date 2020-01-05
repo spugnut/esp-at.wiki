@@ -45,6 +45,14 @@ git clone https://github.com/espressif/crosstool-NG.git
 git clone https://github.com/spugnut/esp-at  
 </pre>
 
+## Connect ESP/USB
+Plug your ESP into a USB adaptor and connect to PC.
+Forward the USB device to your VM.
+In terminal, do:
+<pre>
+sudo chown robin /dev/ttyUSB0
+</pre>
+
 ## Build AT Project
 <pre>
 cd esp-at  
