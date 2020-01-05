@@ -52,9 +52,25 @@ In terminal, do:
 <pre>
 sudo chown [your linux username] /dev/ttyUSB0
 </pre>
+If you run in a VM, you may move to repeat this step every time you unplug or reply your ESP USB adaptor.
 
 ## Build AT Project
 <pre>
 cd esp-at  
 make flash  
 </pre>
+The first time you build, the Espressif IoT Framework Configuration utility will run (note that this may give a build error if the screen resolution is too small). It is primed with the correct defaults for an 1Mbit ESP-01, so save the file, then exit. The build will continue.
+
+After a successful build, make will proceed with trying to flash your device. If you don’t have an ESP plugged in and set to programming mode this will fail.
+
+Next time you run `make flash` you will start flashing your device straight away.
+
+## Rebuild AT Project
+To pickup the latest source code and create a new build, do:
+
+<pre>
+cd esp-at 
+Make clean  
+make flash  
+</pre>
+
