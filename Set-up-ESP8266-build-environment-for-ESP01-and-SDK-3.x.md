@@ -59,7 +59,7 @@ If you run in a VM, you may move to repeat this step every time you unplug or re
 cd esp-at  
 make flash  
 </pre>
-The first time you build, the Espressif IoT Framework Configuration utility will run (note that this may give a build error if the screen resolution is too small). It is primed with the correct defaults for an 1Mbit ESP-01, so save the file, then exit. The build will continue.
+The first time you build, the Espressif IoT Framework Configuration utility will run (note that this may give a build error if the screen resolution is too small). It is primed with the correct defaults for a 1 Mbit ESP-01, so save the file, then exit. The build will continue.
 
 After a successful build, make will proceed with trying to flash your device. If you don’t have an ESP plugged in and set to programming mode this will fail.
 
