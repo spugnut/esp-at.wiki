@@ -64,7 +64,7 @@ After a successful build, `make` will proceed with trying to flash your device. 
 Next time you run `make flash` you will start flashing your device straight away.
 
 ## Rebuild AT Project
-To pickup the latest source code and create a new build, do:
+To pick up the latest source code and create a new build, do:
 
 <pre>
 cd ~/esp/esp-at  
