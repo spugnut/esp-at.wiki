@@ -74,7 +74,7 @@ make clean
 make flash  
 </pre>
 
-## Generate a Single Binary
+## Generate a Single Factory Binary
 It is often advantageous to generate a single binary containing every address to be updated on the ESP device, rather than feeding the flash tool with a list of individual binaries and addresses. 
 
 To do this, do the following:
