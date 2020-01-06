@@ -61,7 +61,7 @@ make flash
 </pre>
 The first time you build, the Espressif IoT Framework Configuration utility will run (note that this may give a build error if the screen resolution is too small). It is primed with the correct defaults for a 1 Mbit ESP-01, so save the file, then exit. The build will continue.
 
-After a successful build, make will proceed with trying to flash your device. If you don’t have an ESP plugged in and set to programming mode this will fail.
+After a successful build, make will proceed with trying to flash your device. If you don’t have an ESP plugged in and set to programming mode this will fail, but that's ok. You can skip to the [Generate a Single Factory Binary](#generate-a-single-factory-binary) section to create a factory binary which you can manually flash it at a later date or in a different OS.
 
 Next time you run `make flash` you will start flashing your device straight away.
 
