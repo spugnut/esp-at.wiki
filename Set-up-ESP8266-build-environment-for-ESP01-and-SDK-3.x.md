@@ -84,3 +84,8 @@ make print_flash_cmd | tail -n 1 > build/download.config
 make factory_bin  
 </pre>
 
+This will create a file at `esp/esp-at/build/factory/factory_ESP_01.bin` or similar, which you can rename to something suiting your version naming conventions, and flash with `esptool.py` using the following:
+
+<pre>
+python esptool.py --chip esp8266 --port [Your serial port name] --baud 115200 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 26m --flash_size 1MB 0x0000 factory_ESP_01.bin  
+</pre>
