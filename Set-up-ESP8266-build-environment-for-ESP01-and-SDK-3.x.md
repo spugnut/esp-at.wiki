@@ -56,7 +56,7 @@ If you run in a VM, you may move to repeat this step every time you unplug or re
 
 ## Build AT Project
 <pre>
-cd esp-at  
+cd ~/esp/esp-at  
 make flash  
 </pre>
 The first time you build, the Espressif IoT Framework Configuration utility will run (note that this may give a build error if the screen resolution is too small). It is primed with the correct defaults for a 1 Mbit ESP-01, so save the file, then exit. The build will continue.
@@ -69,7 +69,7 @@ Next time you run `make flash` you will start flashing your device straight away
 To pickup the latest source code and create a new build, do:
 
 <pre>
-cd esp-at 
+cd ~/esp/esp-at  
 make clean  
 make flash  
 </pre>
@@ -79,7 +79,7 @@ It is often advantageous to generate a single binary containing every address to
 
 To do this, do the following:
 <pre>
-cd esp-at  
+cd ~/esp/esp-at  
 make print_flash_cmd | tail -n 1 > build/download.config  
 make factory_bin  
 </pre>
