@@ -74,7 +74,7 @@ make clean
 make flash  
 </pre>
 
-Generate a Single Binary
+## Generate a Single Binary
 It is often advantageous to generate a single binary containing every address to be updated on the ESP device. To do this, do the following:
 <pre>
 cd esp-at  
