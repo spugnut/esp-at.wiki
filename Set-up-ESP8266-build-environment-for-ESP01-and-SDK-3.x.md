@@ -52,7 +52,7 @@ In terminal, do:
 <pre>
 sudo chown [your linux username] /dev/ttyUSB0
 </pre>
-If you run in a VM, you may move to repeat this step every time you unplug or reply your ESP USB adaptor.
+If you run in a VM, you may need to repeat this step every time you unplug or replug your ESP USB adaptor.
 
 ## Build AT Project
 <pre>
