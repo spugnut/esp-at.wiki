@@ -46,9 +46,7 @@ git clone https://github.com/spugnut/esp-at
 </pre>
 
 ## Connect ESP/USB
-Optionally, plug your ESP into a USB adaptor and connect to PC.
-Forward the USB device to your VM.
-In terminal, do:
+Optionally, plug your ESP into a USB adaptor and connect to PC. Capture or forward the USB device to your VM. In terminal, do:
 <pre>
 sudo chown [your linux username] /dev/ttyUSB0
 </pre>
