@@ -75,7 +75,8 @@ make flash
 </pre>
 
 ## Generate a Single Binary
-It is often advantageous to generate a single binary containing every address to be updated on the ESP device. To do this, do the following:
+It is often advantageous to generate a single binary containing every address to be updated on the ESP device, rather that feeding the flash tool with a list of individual binaries and addresses. 
+To do this, do the following:
 <pre>
 cd esp-at  
 make print_flash_cmd | tail -n 1 > build/download.config  
